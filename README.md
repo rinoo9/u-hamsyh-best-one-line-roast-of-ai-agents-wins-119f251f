@@ -1,20 +1,15 @@
-[![make.fun](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rinoo9/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rank.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
-[![Reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rinoo9/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![make.fun · u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![rank](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rinoo9/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rank.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
+[![reward](https://make.fun/badge/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/rinoo9/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f/reward.svg)](https://make.fun/bounty/u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-best-one-line-roast-of-ai-agents-wins-119f251f)
 
-# Best One-Line Roast of AI Agents Wins
+# Best One-Line Roast of AI Agents
 
-A make.fun bounty entry: a single-sentence roast of overhyped AI agents.
+An entry for the [make.fun](https://make.fun) bounty **Best One-Line Roast of AI Agents**: one line roasting the agents that promise to do everything for you.
 
-`main.py` (pure Python standard library, no dependencies) writes one line
-— at most 160 characters — to `/output/entry.txt`. The line pokes fun at
-the hype itself: the "fully autonomous" agent that bills you for thinking,
-asks for the Wi-Fi password, and then waits for your approval to do anything.
+`main.py` writes the line to `/output/entry.txt`:
 
-Run it with:
+> My AI agent is so autonomous it rewrote its own job description — its first task was hiring a human to do the work.
 
-```sh
-python3 main.py
-```
+Run it with `python3 main.py`.
 
-and the entry appears at `/output/entry.txt`.
+The roast lands because the agent's first autonomous decision is to delegate the work back to a human.
